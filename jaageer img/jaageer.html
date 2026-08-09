@@ -1,0 +1,1576 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+
+
+
+    <style>
+        .font-1 {
+            font-family: 'Trebuchet MS', sans-serif;
+        }
+
+        .profile-bg {
+            background-color: #033969;
+            color: white;
+        }
+
+        .navbar-font-family {
+            font-family: 'Trebuchet MS', sans-serif;
+        }
+
+        /* Add Property Button Styles */
+        .add-property-btn {
+            font-size: 12px;
+            background-color: #e1153f;
+            color: white;
+            border: none;
+            border-radius: 50px;
+            display: inline-flex;
+            align-items: center;
+        }
+
+        .add-icon {
+            background-color: #b90e34;
+            width: 36px;
+            height: 41px;
+            border-top-left-radius: 50%;
+            border-bottom-left-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-left: -6px;
+        }
+
+        .add-icon i {
+            font-size: 18px;
+            color: white;
+        }
+
+        /* Mobile dropdown menu */
+        @media (max-width: 991.98px) {
+            #navbarSupportedContent {
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                background: var(--bs-light) !important;
+                z-index: 1000;
+                padding: 0 15px;
+            }
+
+            .add-property-btn {
+                margin-left: 0;
+                margin-top: 10px;
+                margin-bottom: 10px;
+            }
+
+            .nav-item {
+                border-bottom: 1px solid #dee2e6 !important;
+            }
+        }
+
+        .b {
+            border-bottom: 2px solid #DC143C;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container-fluid bg-light px-0 b">
+
+        <nav class="navbar navbar-expand-lg navbar-light bg-light">
+            <div class="container-fluid"> <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Logo -->
+                <div class="col-lg-2 d-flex">
+                    <div class="navbar-brand">
+                        <img src="./download.svg" alt="" style="height: 32px;">
+                    </div>
+                </div>
+
+                <!-- Toggle Button -->
+
+                <!-- Navbar Content -->
+                <div class="col-lg-9">
+                    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                        <ul class="navbar-nav">
+                            <li class="nav-item">
+                                <a href="#" style="font-size: 13px;"
+                                    class="p-0 ps-3 nav-link active font-1 pe-2 border border-start-0 border-top-0 border-bottom-0 border-end-1 text-dark fw-bold">HOME</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="#" style="font-size: 13px;"
+                                    class="p-0 ps-3 nav-link active font-1 pe-2 border border-start-0 border-top-0 border-bottom-0 border-end-1 text-dark fw-bold">BUY</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="#" style="font-size: 13px;"
+                                    class="p-0 ps-3 nav-link active font-1 pe-2 border border-start-0 border-top-0 border-bottom-0 border-end-1 text-dark fw-bold">RENT</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="#" style="font-size: 13px;"
+                                    class="p-0 ps-3 nav-link active font-1 pe-2 border border-start-0 border-top-0 border-bottom-0 border-end-1 text-dark fw-bold">PROJECTS</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="#" style="font-size: 13px;"
+                                    class="p-0 ps-3 nav-link active font-1 pe-2 border border-start-0 border-top-0 border-bottom-0 border-end-1 text-dark fw-bold">HOME</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="#" style="font-size: 13px;"
+                                    class="p-0 ps-3 nav-link active font-1 pe-2 border border-start-0 border-top-0 border-bottom-0 border-end-1 text-dark fw-bold">AGENCIES</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="#" style="font-size: 13px;"
+                                    class="p-0 ps-3 nav-link active font-1 pe-2 border border-start-0 border-top-0 border-bottom-0 border-end-1 text-dark fw-bold">BLOG</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="#" style="font-size: 13px;"
+                                    class="p-0 ps-3 nav-link active font-1 pe-2 border border-start-0 border-top-0 border-bottom-0 border-end-1 text-dark fw-bold">EVENTS</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="#" style="font-size: 13px;"
+                                    class="p-0 ps-3 nav-link active font-1 pe-2 border border-start-0 border-top-0 border-bottom-0 border-end-1 text-dark fw-bold">WANTED</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="#" style="font-size: 13px;"
+                                    class="p-0 ps-3 nav-link active font-1 pe-2 border border-start-0 border-top-0 border-bottom-0 border-end-1 text-dark fw-bold">REGISTRY
+                                    CALCULATOR</a>
+                            </li>
+
+                            <!-- Other nav items... -->
+                        </ul>
+
+                        <!-- Add Property Button -->
+                        <div class="ms-lg-auto ps-lg-3">
+                            <button class="add-property-btn">
+                                <div class="add-icon">
+                                    <i class="fas fa-plus-circle mx-1"></i>
+                                </div>
+                                Add Property
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Side Buttons -->
+                <div class="col-lg-1 d-flex justify-content-end">
+                    <button class="btn border profile-bg me-2" style="border-radius: 50%;">
+                        <i class="fa-solid fa-user fs-5 py-1"></i>
+                    </button>
+                    <button class="btn border profile-bg" style="border-radius: 50%;">
+                        <i class="fa-solid fa-magnifying-glass fs-5 py-1"></i>
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </div>
+
+
+
+    <style>
+        .hero-section {
+            background: linear-gradient(rgb(0 0 0 / 5%), rgba(0, 0, 0, 0.6)), url(./main-bg-blur.jpg);
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 150px 0;
+            height: 700px;
+        }
+
+        .search-card {
+            background-color: rgba(255, 255, 255, 0.534);
+            border-radius: 20px;
+            padding: 15px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            border: 1px solid white;
+        }
+
+        .pills {
+            background-color: rgba(255, 255, 255, 0.534);
+        }
+
+        .nav-pills .nav-link {
+            color: #333;
+            font-weight: 500;
+        }
+
+        .bord {
+            border-radius: 20px;
+        }
+
+        .fontt {
+            font-size: 12px;
+        }
+
+        .hightt {
+            height: 66px;
+        }
+
+        .roundedq {
+            border-radius: 10px;
+            height: 65px;
+        }
+
+        .pill-height {
+            height: 48px;
+        }
+
+        .down-img {
+            height: 100px;
+
+        }
+
+        .img-marg {
+            margin-top: 150px !important;
+        }
+
+
+
+        /* Google Fonts - Poppins */
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .slide-container {
+            max-width: 1120px;
+            width: 100%;
+            padding: 40px 0;
+        }
+
+        .card {
+            border-radius: 25px;
+            background-color: #FFF;
+            margin: 0 10px;
+            height: 500px;
+        }
+
+        .image-content,
+        .card-content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 10px 14px;
+        }
+
+        .image-content {
+            position: relative;
+            row-gap: 5px;
+            padding: 25px 0;
+        }
+
+        .overlay {
+            position: absolute;
+            left: 0;
+            top: 0;
+            height: 100%;
+            width: 100%;
+            background-color: #4070F4;
+            border-radius: 25px 25px 0 25px;
+        }
+
+        .overlay::before,
+        .overlay::after {
+            content: '';
+            position: absolute;
+            right: 0;
+            bottom: -40px;
+            height: 40px;
+            width: 40px;
+            background-color: #4070F4;
+        }
+
+        .overlay::after {
+            border-radius: 0 25px 0 0;
+            background-color: #FFF;
+        }
+
+        .card-image {
+            position: relative;
+            height: 150px;
+            width: 150px;
+            border-radius: 50%;
+            background: #FFF;
+            padding: 3px;
+        }
+
+        .card-image .card-img {
+            height: 100%;
+            width: 100%;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 4px solid #4070F4;
+        }
+
+        .name {
+            font-size: 18px;
+            font-weight: 500;
+            color: #333;
+        }
+
+        .description {
+            font-size: 14px;
+            color: #707070;
+            text-align: center;
+        }
+
+        .button {
+            border: none;
+            font-size: 16px;
+            color: #FFF;
+            padding: 8px 16px;
+            background-color: #4070F4;
+            border-radius: 6px;
+            margin: 14px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .button:hover {
+            background: #265DF2;
+        }
+
+        .carousel-control-prev,
+        .carousel-control-next {
+            width: auto;
+            color: #6E93f7;
+            transition: color 0.3s ease;
+        }
+
+        .carousel-control-prev:hover,
+        .carousel-control-next:hover {
+            color: #4070F4;
+        }
+
+        .carousel-control-prev-icon,
+        .carousel-control-next-icon {
+            filter: invert(70%) sepia(44%) saturate(748%) hue-rotate(192deg) brightness(98%) contrast(92%);
+            width: 35px;
+            height: 35px;
+        }
+
+        .carousel-indicators [data-bs-target] {
+            background-color: #6E93f7;
+            opacity: 1;
+            height: 10px;
+            width: 10px;
+            border-radius: 50%;
+            margin: 0 5px;
+        }
+
+        .carousel-indicators .active {
+            background-color: #4070F4;
+        }
+
+        @media screen and (max-width: 768px) {
+
+            .carousel-control-prev,
+            .carousel-control-next {
+                display: none;
+            }
+        }
+    </style>
+
+
+
+    <!-- Hero Section with Search Form -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8 text-center ">
+                    <h1 class=" fw-bold mb-3">Pakistan's Premium Property Portal</h1>
+                    <p class="lead">Search for Property Listings</p>
+                </div>
+            </div>
+
+
+
+            <!-- Tabs Section -->
+            <div class="row justify-content-center px-2 px-lg-0">
+                <div class="col-12 col-lg-10" style="max-width: 80%;">
+                    <div class="search-car">
+                        <ul class="nav mb-3 mb-lg-4 flex-nowrap overflow-auto pb-2" id="propertyTypeTab"
+                            style="-webkit-overflow-scrolling: touc;">
+                            <li class="nav-item pills rounded-pill mx-2 bg-danger">
+                                <a class="nav-link  px-5  speech-bubble  fw-semibold text-light pill-height active  "
+                                    href="#">Buy</a>
+                            </li>
+                            <li class="nav-item pills rounded-pill mx-2">
+                                <a class="nav-link rounded-pill px-3 px-lg-5 speech-bubble fw-semibold text-light pill-height d-flex align-items-center"
+                                    href="#">Rent</a>
+                            </li>
+                            <li class="nav-item pills rounded-pill mx-2">
+                                <a class="nav-link rounded-pill px-3 px-lg-5 speech-bubble fw-semibold text-light pill-height d-flex align-items-center"
+                                    href="#">Projects</a>
+                            </li>
+                            <li class="nav-item pills rounded-pill mx-2 d-none d-lg-block ">
+                                <a class="nav-link rounded-pill px-3 px-lg-5 speech-bubble fw-semibold text-light pill-height d-flex align-items-center"
+                                    href="#">Agencies</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Search Form -->
+            <div class="row justify-content-center px-2 px-lg-0">
+                <div class="col-12 col-lg-10" style="max-width: 80%;">
+                    <form>
+                        <div class="row g-2 g-lg-3 align-items-center search-card">
+                            <!-- City Select -->
+                            <div class="col-6 col-md-3 col-lg-3">
+                                <div class="bg-light roundedq h-100 py-1">
+                                    <label for="city"
+                                        class="form-label fw-bold text-danger mb-0 ms-2 ms-lg-3 small">City</label>
+                                    <select class="form-select border-0 bg-light p-0 ps-2 small">
+                                        <option selected>Lahore</option>
+                                        <option>Karachi</option>
+                                        <option>Islamabad</option>
+                                        <option>Rawalpindi</option>
+                                        <option>Faisalabad</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <!-- Property Select -->
+                            <div class="col-6 col-md-3 col-lg-3">
+                                <div class="bg-light roundedq h-100 py-1">
+                                    <label for="property"
+                                        class="form-label fw-bold text-danger mb-0 ms-2 ms-lg-3 small">Property</label>
+                                    <select class="form-select border-0 bg-light p-0 ps-2 ps-lg-3 small">
+                                        <option selected>All</option>
+                                        <option>Houses</option>
+                                        <option>Apartments</option>
+                                        <option>Plots</option>
+                                        <option>Commercial</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <!-- Location Search -->
+                            <div class="col-12 col-md-5 col-lg-5 mt-2 mt-md-0">
+                                <div class="bg-light roundedq h-100 py-1">
+                                    <label for="location"
+                                        class="form-label fw-bold text-danger mb-0 ms-2 ms-lg-3 small">Location</label>
+                                    <input type="search" class="form-control border-0 bg-light p-0 ps-2 ps-lg-3 small"
+                                        placeholder="Enter Location">
+                                </div>
+                            </div>
+
+                            <!-- Search Button -->
+                            <div class="col-12 col-md-1 col-lg-1 mt-2 mt-md-0">
+                                <button type="submit"
+                                    class="btn btn-danger roundedq w-100 h-100 d-flex justify-content-center align-items-center"
+                                    style="min-height: 56px;">
+                                    <i class="fas fa-search"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Image Section -->
+            <div class="text-center d-none  d-lg-block img-marg">
+                <img src="./download.png" alt="Download App" class="img-fluid" style="max-height: 120px;">
+            </div>
+        </div>
+    </section>
+
+    <style>
+        /* Custom styles to enhance responsiveness */
+        @media (max-width: 767.98px) {
+            #propertyTypeTab {
+                padding-bottom: 8px;
+            }
+
+            .search-card .form-control,
+            .search-card .form-select {
+                height: 42px;
+            }
+
+            .hero-section {
+                padding-top: 1.5rem;
+                padding-bottom: 1.5rem;
+            }
+        }
+
+        @media (min-width: 768px) and (max-width: 1199.98px) {
+            .nav-pills .nav-link {
+                padding-left: 2rem !important;
+                padding-right: 2rem !important;
+            }
+        }
+
+        /* Maintain your existing custom styles */
+        .roundedq {
+            border-radius: 8px !important;
+        }
+
+        .pill-height {
+            height: 40px;
+        }
+
+        .speech-bubble {
+            /* Your existing speech-bubble styles */
+        }
+    </style>
+    <!--------------------------------------------------- SMAL CARASULER------------------------------------------------------ -->
+    <div class="container">
+
+        <div id="carouselExampleFade" class="carousel slide carousel-fade m-3" data-bs-ride="carousel">
+            <div class="carousel-inner" style="border-radius: 10px;">
+                <div class="carousel-item active">
+                    <img src="./GC-lg-banner.jpg" class="d-block w-100" alt="...">
+                </div>
+                <div class="carousel-item">
+                    <img src="./golf_evnu_lg.jpg" class="d-block w-100" alt="...">
+                </div>
+                <div class="carousel-item">
+                    <img src="./Smart_Business_District.jpg" class="d-block w-100" alt="...">
+                </div>
+            </div>
+        </div>
+
+    </div>
+    <!--------------------------------------------------- FIRST CARASULER------------------------------------------------------ -->
+
+
+    <!-- First Carousel -->
+    <div class="container">
+        <div class="main-permium">
+            <div class="d-flex align-items-center justify-content-center my-2">
+                <div class="" style="height: 1px; background-color:  #dc3545;     width: 8%;
+    margin: auto 0px;"></div>
+                <span class="mx-3 text-uppercase fw-bold text-anger"
+                    style="letter-spacing: 1px; font-size: 1.2rem; color: #dc3545;">
+                    Our
+                </span>
+                <div class="" style="height: 1px; background-color: #dc3545;    width: 8%;
+    margin: auto 0px;"></div>
+
+
+            </div>
+            <div class="text-center p-0">
+                <h2 class=" fw-bolder text-uppercase mb-0 fs-4" style="letter-spacing: 1px;  color:#0e4078;;">Premium
+                    Projects</h2>
+
+            </div>
+        </div>
+        <div class="slide-container">
+            <div id="propertyCarousel1" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <!-- First Slide -->
+                    <div class="carousel-item active">
+                        <div class="row g-3 justify-content-center">
+                            <div class="col-12 col-md-6 col-lg-4">
+                                <div class="card lazy-bg-card h-100 position-relative"
+                                    style="background-image: url(./shalimar-homes-sargodha-lahore-gulberg-city-sargodha-2--property-1677747806.jpg); background-size: cover; background-position: center; min-height: 500px;">
+                                    <div class="position-absolute bottom-0 start-0 end-0"
+                                        style="height: 40%; background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 100%);">
+                                    </div>
+                                    <div class="card-content position-absolute bottom-0 start-0 text-start"
+                                        style="text-shadow: 1px 1px #000;">
+                                        <h1 class="name text-white mb-1 ps-2"
+                                            style="font-size: 19px; font-weight: 700;">Canal Palms Luxury</h1>
+                                        <p class="description text-white text-start" style="font-size: 12px;">SARGODHA
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-12 col-md-6 col-lg-4 d-none d-md-block">
+                                <div class="card lazy-bg-card h-100 position-relative"
+                                    style="background-image: url(./shalimar-homes-35-marla-villas-gulberg-city-sargodha-1-property-1725003089.jpg); background-size: cover; background-position: center; min-height: 500px;">
+                                    <div class="position-absolute bottom-0 start-0 end-0"
+                                        style="height: 40%; background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 100%);">
+                                    </div>
+                                    <div class="card-content position-absolute bottom-0 start-0 text-start"
+                                        style="text-shadow: 1px 1px #000;">
+                                        <h1 class="name text-white mb-1 ps-2"
+                                            style="font-size: 19px; font-weight: 700;">Canal Palms Luxury</h1>
+                                        <p class="description text-white text-start" style="font-size: 12px;">SARGODHA
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-12 col-md-6 col-lg-4 d-none d-lg-block">
+                                <div class="card lazy-bg-card h-100 position-relative"
+                                    style="background-image: url(./gulberg-city-sargodha-sargodha-gulberg-city-5-1428239412.jpg); background-size: cover; background-position: center; min-height: 500px;">
+                                    <div class="position-absolute bottom-0 start-0 end-0"
+                                        style="height: 40%; background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 100%);">
+                                    </div>
+                                    <div class="card-content position-absolute bottom-0 start-0 text-start"
+                                        style="text-shadow: 1px 1px #000;">
+                                        <h1 class="name text-white mb-1 ps-2"
+                                            style="font-size: 19px; font-weight: 700;">Canal Palms Luxury</h1>
+                                        <p class="description text-white text-start" style="font-size: 12px;">SARGODHA
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Second Slide -->
+                    <div class="carousel-item">
+                        <div class="row g-3 justify-content-center">
+                            <div class="col-12 col-md-6 col-lg-4">
+                                <div class="card lazy-bg-card h-100 position-relative"
+                                    style="background-image: url(./gulberg-city-sargodha-sargodha-gulberg-city-5-1428239412.jpg); background-size: cover; background-position: center; min-height: 500px;">
+                                    <div class="position-absolute bottom-0 start-0 end-0"
+                                        style="height: 40%; background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 100%);">
+                                    </div>
+                                    <div class="card-content position-absolute bottom-0 start-0 text-start"
+                                        style="text-shadow: 1px 1px #000;">
+                                        <h1 class="name text-white mb-1 ps-2"
+                                            style="font-size: 19px; font-weight: 700;">Canal Palms Luxury</h1>
+                                        <p class="description text-white text-start" style="font-size: 12px;">SARGODHA
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-12 col-md-6 col-lg-4 d-none d-md-block">
+                                <div class="card lazy-bg-card h-100 position-relative"
+                                    style="background-image: url(./gulberg-apartment-homes-gulberg-city-sargodha-9-1724072-property-1724072318.jpg); background-size: cover; background-position: center; min-height: 500px;">
+                                    <div class="position-absolute bottom-0 start-0 end-0"
+                                        style="height: 40%; background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 100%);">
+                                    </div>
+                                    <div class="card-content position-absolute bottom-0 start-0 text-start"
+                                        style="text-shadow: 1px 1px #000;">
+                                        <h1 class="name text-white mb-1 ps-2"
+                                            style="font-size: 19px; font-weight: 700;">Canal Palms Luxury</h1>
+                                        <p class="description text-white text-start" style="font-size: 12px;">SARGODHA
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-12 col-md-6 col-lg-4 d-none d-lg-block">
+                                <div class="card lazy-bg-card h-100 position-relative"
+                                    style="background-image: url(./green-palms-housing-scheme-sargodha-sargodha-bypass-s-property-1725003474.jpg); background-size: cover; background-position: center; min-height: 500px;">
+                                    <div class="position-absolute bottom-0 start-0 end-0"
+                                        style="height: 40%; background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 100%);">
+                                    </div>
+                                    <div class="card-content position-absolute bottom-0 start-0 text-start"
+                                        style="text-shadow: 1px 1px #000;">
+                                        <h1 class="name text-white mb-1 ps-2"
+                                            style="font-size: 19px; font-weight: 700;">Canal Palms Luxury</h1>
+                                        <p class="description text-white text-start" style="font-size: 12px;">SARGODHA
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Carousel Controls -->
+                <button class="carousel-control-prev" type="button" data-bs-target="#propertyCarousel1"
+                    data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#propertyCarousel1"
+                    data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+
+
+
+
+    <!-- ----------------------------------------------- 2HOUSE SALE CAROSULE ----------------------------------------------------------- -->
+    <!-- Second Carousel -->
+    <div class="container">
+        <div class="main-permium">
+            <div class="d-flex align-items-center justify-content-center my-2">
+                <div class="" style="height: 1px; background-color:  #dc3545;     width: 8%;
+    margin: auto 0px;"></div>
+                <span class="mx-3 text-uppercase fw-bold text-anger"
+                    style="letter-spacing: 1px; font-size: 1.2rem; color:#dc3545 ;">
+                    Featured
+                </span>
+                <div class="" style="height: 1px; background-color: #dc3545;    width: 8%;
+    margin: auto 0px;"></div>
+
+
+            </div>
+            <div class="text-center p-0">
+                <h2 class=" fw-bolder text-uppercase mb-0 fs-4" style="letter-spacing: 1px;  color:#0e4078;">Exclusive
+                    Properties</h2>
+
+            </div>
+        </div>
+        <div class="slide-container">
+            <div id="propertyCarousel2" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <!-- First Slide -->
+                    <div class="carousel-item active">
+                        <div class="row g-3 justify-content-center">
+                            <div class="col-12 col-md-6 col-lg-4">
+                                <div class="card shadow-sm mb-5" style="max-width: 350px; height: 488px;">
+                                    <img src="./4-kanal-double-storey-furnished-house-for-sale-in-dha-p-property-1750510558.jpg"
+                                        class="card-img-top  " alt="Property Image"
+                                        style="background-size: cover; background-position: center; height: 350px;">
+                                    <div class="card-body">
+                                        <h5 class="card-title fw-bold mb-1" style="font-size: 16px;">10 Marla Double
+                                            Storey House For</h5>
+                                        <div class="d-flex align-items-center mb-2 " style="font-size: 10px;">
+                                            <span class="me-2"><i class="fas fa-bed text-anger "></i> 5</span>
+                                            <span class="me-2"><i class="fas fa-bath text-anger "></i> 6</span>
+                                            <span><i class="fas fa-vector-square text-anger "></i> 10 Marla</span>
+                                        </div>
+                                        <h4 class="  fw-bold mb-2" style="color: #0e4078;"><span
+                                                style="font-size: 11px;"> PKR</span> 3.5 Crore</h4>
+                                        <div class="text-muted small" style="font-size: 10px;">
+                                            <i class="far fa-clock"></i> 5 days ago
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-12 col-md-6 col-lg-4 d-none d-md-block">
+                                <div class="card shadow-sm mb-5" style="max-width: 350px; height: 488px;">
+                                    <img src="./5-marla-double-storey-brand-new-house-for-sale-in-gulbe-property-1750509705.jpg"
+                                        class="card-img-top " alt="Property Image"
+                                        style="background-size: cover; background-position: center; height: 350px;">
+                                    <div class="card-body">
+                                        <h5 class="card-title fw-bold mb-1" style="font-size: 16px;">10 Marla Double
+                                            Storey House For</h5>
+                                        <div class="d-flex align-items-center mb-2" style="font-size: 10px;">
+                                            <span class="me-2"><i class="fas fa-bed text-anger "></i> 5</span>
+                                            <span class="me-2"><i class="fas fa-bath text-anger "></i> 6</span>
+                                            <span><i class="fas fa-vector-square text-anger "></i> 10 Marla</span>
+                                        </div>
+                                        <h4 class="  fw-bold mb-2" style="color: #0e4078;"><span
+                                                style="font-size: 11px;"> PKR</span> 3.5 Crore</h4>
+                                        <div class="text-muted small" style="font-size: 10px;">
+                                            <i class="far fa-clock"></i> 5 days ago
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-12 col-md-6 col-lg-4 d-none d-lg-block">
+                                <div class="card shadow-sm mb-5" style="max-width: 350px; height: 488px;">
+                                    <img src="./5-marla-double-storey-house-for-sale-in-shadman-city-phase-1-civil-hospital-road-bahawalpur-shadman-city-57540-212939337.jpg"
+                                        class="card-img-top" alt="Property Image"
+                                        style="background-size: cover; background-position: center; height: 350px;">
+                                    <div class="card-body">
+                                        <h5 class="card-title fw-bold mb-1" style="font-size: 16px; ">10 Marla Double
+                                            Storey House For</h5>
+                                        <div class="d-flex align-items-center mb-2" style="font-size: 10px;">
+                                            <span class="me-2"><i class="fas fa-bed text-anger "></i> 5</span>
+                                            <span class="me-2"><i class="fas fa-bath text-anger "></i> 6</span>
+                                            <span><i class="fas fa-vector-square text-anger "></i> 10 Marla</span>
+                                        </div>
+                                        <h4 class="  fw-bold mb-2" style="color: #0e4078;"><span
+                                                style="font-size: 11px;"> PKR</span> 3.5 Crore</h4>
+                                        <div class="text-muted small" style="font-size: 10px;">
+                                            <i class="far fa-clock"></i> 5 days ago
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Second Slide -->
+                    <div class="carousel-item">
+                        <div class="row g-3 justify-content-center">
+                            <div class="col-12 col-md-6 col-lg-4">
+                                <div class="card shadow-sm mb-5" style="max-width: 350px; height: 488px;">
+                                    <img src="./5-marla-double-unit-stunning-house-for-sale-in-bahria-t-property-1750510100.jpg"
+                                        class="card-img-top" alt="Property Image"
+                                        style="background-size: cover; background-position: center; height: 350px;">
+                                    <div class="card-body">
+                                        <h5 class="card-title fw-bold mb-1" style="font-size: 16px;">10 Marla Double
+                                            Storey House For</h5>
+                                        <div class="d-flex align-items-center mb-2" style="font-size: 10px;">
+                                            <span class="me-2"><i class="fas fa-bed text-anger "></i> 5</span>
+                                            <span class="me-2"><i class="fas fa-bath text-anger "></i> 6</span>
+                                            <span><i class="fas fa-vector-square text-anger "></i> 10 Marla</span>
+                                        </div>
+                                        <h4 class="  fw-bold mb-2" style="color: #0e4078;"><span
+                                                style="font-size: 11px;"> PKR</span> 3.5 Crore</h4>
+                                        <div class="text-muted small" style="font-size: 10px;">
+                                            <i class="far fa-clock"></i> 5 days ago
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-6 col-lg-4">
+                                <div class="card shadow-sm mb-5" style="max-width: 350px; height: 488px;">
+                                    <img src="./7-marla-house-for-sale-in-new-raza-garden-new-raza-gard-property-1750510002.jpg"
+                                        class="card-img-top" alt="Property Image"
+                                        style="background-size: cover; background-position: center; height: 350px;">
+                                    <div class="card-body">
+                                        <h5 class="card-title fw-bold mb-1" style="font-size: 16px;">10 Marla Double
+                                            Storey House For</h5>
+                                        <div class="d-flex align-items-center mb-2" style="font-size: 10px;">
+                                            <span class="me-2 "><i class="fas fa-bed text-anger "></i> 5</span>
+                                            <span class="me-2"><i class="fas fa-bath text-anger "></i> 6</span>
+                                            <span><i class="fas fa-vector-square text-anger "></i> 10 Marla</span>
+                                        </div>
+                                        <h4 class="  fw-bold mb-2" style="color: #0e4078;"><span
+                                                style="font-size: 11px;"> PKR</span> 3.5 Crore</h4>
+                                        <div class="text-muted small" style="font-size: 10px;">
+                                            <i class="far fa-clock"></i> 5 days ago
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-6 col-lg-4">
+                                <div class="card shadow-sm mb-5" style="max-width: 350px; height: 488px;">
+                                    <img src="./5-marla-double-storey-house-for-sale-in-airport-housing-property-1750510158.jpg"
+                                        class="card-img-top" alt="Property Image"
+                                        style="background-size: cover; background-position: center; height: 350px;">
+                                    <div class="card-body">
+                                        <h5 class="card-title fw-bold mb-1" style="font-size: 16px;">10 Marla Double
+                                            Storey House For</h5>
+                                        <div class="d-flex align-items-center mb-2" style="font-size: 10px;">
+                                            <span class="me-2"><i class="fas fa-bed text-anger "></i> 5</span>
+                                            <span class="me-2"><i class="fas fa-bathtext-anger "></i> 6</span>
+                                            <span><i class="fas fa-vector-square text-anger "></i> 10 Marla</span>
+                                        </div>
+                                        <h4 class="  fw-bold mb-2" style="color: #0e4078;"><span
+                                                style="font-size: 11px;"> PKR</span> 3.5 Crore</h4>
+                                        <div class="text-muted small" style="font-size: 10px;">
+                                            <i class="far fa-clock"></i> 5 days ago
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Controls -->
+                <button class="carousel-control-prev" type="button" data-bs-target="#propertyCarousel2"
+                    data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#propertyCarousel2"
+                    data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Make sure you have Bootstrap 5 JS and Font Awesome included -->
+    <!----------------------------------------------------------------------- 4 carosuel-------------------------------------------------------------------- -->
+
+
+    <!----------------------------------------------------------------------- 5 carosuel-------------------------------------------------------------------- -->
+    <style>
+        .ftn {
+            font-family: 'Trebuchet MS', sans-serif;
+        }
+    </style>
+    <div class="container ">
+        <div class="main-permium">
+            <div class="d-flex align-items-center justify-content-center my-2">
+                <div class="" style="height: 1px; background-color:  #dc3545;     width: 8%;
+    margin: auto 0px;"></div>
+                <span class="mx-3 text-uppercase fw-bold text-anger"
+                    style="letter-spacing: 1px; font-size: 1.2rem; color:#dc3545 ;">
+                    Latest
+                </span>
+                <div class="" style="height: 1px; background-color: #dc3545;    width: 8%;
+    margin: auto 0px;"></div>
+
+
+            </div>
+            <div class="text-center p-0">
+                <h2 class=" fw-bolder text-uppercase mb-0 fs-4" style="letter-spacing: 1px;  color:#0e4078;"> Blog &
+                    Posts</h2>
+
+            </div>
+        </div>
+        <div class="slide-container">
+            <div id="propertyCarousel3" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <!-- First Slide -->
+                    <div class="carousel-item active">
+                        <div class="row g-3 justify-content-center">
+                            <div class="col-12 col-md-6 col-lg-4 ">
+                                <div class="card shadow-sm mb-5 active" style="max-width: 350px; height: 350px;">
+                                    <img src="./thumb475-winter--self-care-cozy-living-at-home-blog-1738256821.jpg"
+                                        class="card-img-top p-3 " alt="Property Image"
+                                        style="background-size: cover; background-position: center; height: 200px; ">
+                                    <div class="card-body">
+                                        <div class="d-flex ">
+
+                                            <span class="me-3"><i class="fa-solid fa-circle-dot text-anger "
+                                                    style="font-size: 13px;"></i></span>
+                                            <p class="pt-1 " style="font-size: 12px;">RealEstate</p>
+                                            <span class="mx-3"><i class="fa-solid fa-circle-dot text-anger"
+                                                    style="font-size: 13px;"></i></span>
+                                            <p class="pt-1" style="font-size: 12px;">Featured</p>
+                                        </div>
+
+                                        <div class="head">
+                                            <h5 class="card-title fw-bold mb-1" style="font-size: 16px;">10 Marla Double
+                                                Storey House For</h5>
+                                        </div>
+                                        <div class="d-flex justify-content-between align-items-center ">
+                                            <button class="btn text-light"
+                                                style="background-color: #0e4078;        padding: 3px 8px !important; font-size: 14px;">4
+                                                month ago</button>
+                                            <button class="btn text-light px-4" style="background-color: #dc143c; border-top-left-radius: 60px !important;
+                 border-bottom-right-radius: 60px !important;     padding: 5px 25px !important; font-size: 14px;">view
+                                                detail</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-12 col-md-6 col-lg-4 d-none d-md-block">
+                                <div class="card shadow-sm mb-5" style="width: 100; height: 350px;">
+                                    <img src="./thumb475-should-you-buy-a-house-in-lahore-blog-1738742281.jpg"
+                                        class="card-img-top p-3 " alt="Property Image"
+                                        style="background-size: cover; background-position: center; height: 200px; ">
+                                    <div class="card-body">
+                                        <div class="d-flex ">
+
+                                            <span class="me-3"><i class="fa-solid fa-circle-dot text-anger "
+                                                    style="font-size: 13px;"></i></span>
+                                            <p class="pt-1 " style="font-size: 12px;">RealEstate</p>
+                                            <span class="mx-3"><i class="fa-solid fa-circle-dot text-anger"
+                                                    style="font-size: 13px;"></i></span>
+                                            <p class="pt-1" style="font-size: 12px;">Featured</p>
+                                        </div>
+
+                                        <div class="head">
+                                            <h5 class="card-title fw-bold mb-1" style="font-size: 16px;">10 Marla Double
+                                                Storey House For</h5>
+                                        </div>
+                                        <div class="d-flex justify-content-between align-items-center ">
+                                            <button class="btn text-light"
+                                                style="background-color: #0e4078;        padding: 3px 8px !important; font-size: 14px;">4
+                                                month ago</button>
+                                            <button class="btn text-light px-4" style="background-color: #dc143c; border-top-left-radius: 60px !important;
+                 border-bottom-right-radius: 60px !important;     padding: 5px 25px !important;font-size: 14px;">view
+                                                detail</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-12 col-md-6 col-lg-4 d-none d-lg-block">
+                                <div class="card shadow-sm mb-5" style="max-width: 350px; height: 350px;">
+                                    <img src="./thumb475-home-interior-design-trends-for-2025-whats-in-what-blog-1741177953.jpg"
+                                        class="card-img-top p-3 " alt="Property Image"
+                                        style="background-size: cover; background-position: center; height: 200px;">
+                                    <div class="card-body">
+                                        <div class="d-flex ">
+
+                                            <span class="me-3"><i class="fa-solid fa-circle-dot text-anger "
+                                                    style="font-size: 13px;"></i></span>
+                                            <p class="pt-1 " style="font-size: 12px;">RealEstate</p>
+                                            <span class="mx-3"><i class="fa-solid fa-circle-dot text-anger"
+                                                    style="font-size: 13px;"></i></span>
+                                            <p class="pt-1" style="font-size: 12px;">Featured</p>
+                                        </div>
+
+                                        <div class="head">
+                                            <h5 class="card-title fw-bold mb-1" style="font-size: 16px;">10 Marla Double
+                                                Storey House For</h5>
+                                        </div>
+                                        <div class="d-flex justify-content-between align-items-center ">
+                                            <button class="btn text-light"
+                                                style="background-color: #0e4078;        padding: 3px 8px !important; font-size: 14px;">4
+                                                month ago
+                                            </button>
+                                            <button class="btn text-light px-4" style="background-color: #dc143c; border-top-left-radius: 60px !important;border-bottom-right-radius: 60px !important;     padding: 5px 25px !important; font-size: 14px;">view
+                                                detail
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Second Slide -->
+                    <div class="carousel-item">
+                        <div class="row g-3 justify-content-center">
+                            <div class="col-12 col-md-6 col-lg-4">
+                                <div class="card shadow-sm mb-5" style="max-width: 350px; height: 350px;">
+                                    <img src="./thumb475-introduction-to-apartment-investments-blog-1732966771.jpg"
+                                        class="card-img-top p-3 " alt="Property Image"
+                                        style="background-size: cover; background-position: center; height: 200px;">
+                                    <div class="card-body">
+                                        <div class="d-flex ">
+
+                                            <span class="me-3"><i class="fa-solid fa-circle-dot text-anger "
+                                                    style="font-size: 13px;"></i></span>
+                                            <p class="pt-1 " style="font-size: 12px;">RealEstate</p>
+                                            <span class="mx-3"><i class="fa-solid fa-circle-dot text-anger"
+                                                    style="font-size: 13px;"></i></span>
+                                            <p class="pt-1" style="font-size: 12px;">Featured</p>
+                                        </div>
+
+                                        <div class="head">
+                                            <h5 class="card-title fw-bold mb-1" style="font-size: 16px;">10 Marla Double
+                                                Storey House For</h5>
+                                        </div>
+                                        <div class="d-flex justify-content-between align-items-center ">
+                                            <button class="btn text-light"
+                                                style="background-color: #0e4078;        padding: 3px 8px !important; font-size: 14px;">4
+                                                month ago</button>
+                                            <button class="btn text-light px-4" style="background-color: #dc143c; border-top-left-radius: 60px !important;
+                 border-bottom-right-radius: 60px !important;     padding: 5px 25px !important; font-size: 14px;">view
+                                                detail</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-6 col-lg-4">
+                                <div class="card shadow-sm mb-5" style="max-width: 350px; height: 350px;">
+                                    <img src="./thumb475-should-you-buy-a-house-in-lahore-blog-1738742281.jpg"
+                                        class="card-img-top p-3 " alt="Property Image"
+                                        style="background-size: cover; background-position: center; height: 200px;">
+                                    <div class="card-body">
+                                        <div class="d-flex ">
+
+                                            <span class="me-3"><i class="fa-solid fa-circle-dot text-anger "
+                                                    style="font-size: 13px;"></i></span>
+                                            <p class="pt-1 " style="font-size: 12px;">RealEstate</p>
+                                            <span class="mx-3"><i class="fa-solid fa-circle-dot text-anger"
+                                                    style="font-size: 13px;"></i></span>
+                                            <p class="pt-1" style="font-size: 12px;">Featured</p>
+                                        </div>
+
+                                        <div class="head">
+                                            <h5 class="card-title fw-bold mb-1" style="font-size: 16px;">10 Marla Double
+                                                Storey House For</h5>
+                                        </div>
+                                        <div class="d-flex justify-content-between align-items-center ">
+                                            <button class="btn text-light"
+                                                style="background-color: #0e4078;        padding: 3px 8px !important; font-size: 14px;">4
+                                                month ago</button>
+                                            <button class="btn text-light px-4" style="background-color: #dc143c; border-top-left-radius: 60px !important;
+                 border-bottom-right-radius: 60px !important;     padding: 5px 25px !important; font-size: 14px;">view
+                                                detail</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-6 col-lg-4">
+                                <div class="card shadow-sm mb-5" style="max-width: 350px; height: 350px;">
+                                    <img src="./thumb475-winter--self-care-cozy-living-at-home-blog-1738256821.jpg"
+                                        class="card-img-top p-3 " alt="Property Image"
+                                        style="background-size: cover; background-position: center; height: 200px;">
+                                    <div class="card-body">
+                                        <div class="d-flex ">
+
+                                            <span class="me-3"><i class="fa-solid fa-circle-dot text-anger "
+                                                    style="font-size: 13px;"></i></span>
+                                            <p class="pt-1 " style="font-size: 12px;">RealEstate</p>
+                                            <span class="mx-3"><i class="fa-solid fa-circle-dot text-anger"
+                                                    style="font-size: 13px;"></i></span>
+                                            <p class="pt-1" style="font-size: 12px;">Featured</p>
+                                        </div>
+
+                                        <div class="head">
+                                            <h5 class="card-title fw-bold mb-1" style="font-size: 16px;">10 Marla Double
+                                                Storey House For</h5>
+                                        </div>
+                                        <div class="d-flex justify-content-between align-items-center ">
+                                            <button class="btn text-light"
+                                                style="background-color: #0e4078;        padding: 3px 8px !important; font-size: 14px;">4
+                                                month ago</button>
+                                            <button class="btn text-light px-4" style="background-color: #dc143c; border-top-left-radius: 60px !important;
+                 border-bottom-right-radius: 60px !important;     padding: 5px 25px !important; font-size: 14px;">view
+                                                detail</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Controls -->
+                <button class="carousel-control-prev" type="button" data-bs-target="#propertyCarousel3"
+                    data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#propertyCarousel3"
+                    data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </div>
+        
+    </div>
+
+
+
+
+
+
+
+
+
+    <!------------------------------------------------------ TABLEL LIST -------------------------------------------------->
+    <style>
+        h5 {
+            font-weight: bold;
+        }
+
+        .section-title {
+            color: #0d6efd;
+            font-size: 10px;
+            font-weight: bold;
+        }
+
+        .location-title {
+            color: #dc3545;
+        }
+
+        .www {
+            color: #dc143c;
+            font-size: 10px;
+            padding-right: 5px;
+        }
+
+        ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .text-anger {
+            color: #dc143c;
+        }
+
+        .ffont {
+            font-size: 13px;
+            font-family: sans-serif;
+
+        }
+    </style>
+    <div class="container border-top border-bottom pt-3 pb-3">
+    <div class="row">
+        <h5 class="text-primary text-center mb-3">House for Sale in <span class="location-title">Popular Locations of Pakistan</span></h5>
+        <div class="col-6 col-md-3 mb-3">
+            <ul class="list-unstyled">
+                <li class="ffont mb-2"><span class="www"><i class="fa-solid fa-location-dot"></i></span> Houses for Sale in Sargodha (1151)</li>
+                <li class="ffont mb-2"><span class="www"><i class="fa-solid fa-location-dot"></i></span> Houses for Sale in Lahore (231)</li>
+                <li class="ffont mb-2"><span class="www"><i class="fa-solid fa-location-dot"></i></span> Houses for Sale in Multan (144)</li>
+                <li class="ffont mb-2"><span class="www"><i class="fa-solid fa-location-dot"></i></span> Houses for Sale in Rawalpindi (131)</li>
+                <li class="ffont mb-2"><span class="www"><i class="fa-solid fa-location-dot"></i></span> Houses for Sale in Islamabad (129)</li>
+                <li class="ffont mb-2"><span class="www"><i class="fa-solid fa-location-dot"></i></span> Houses for Sale in Faisalabad (44)</li>
+            </ul>
+        </div>
+        <div class="col-6 col-md-3 mb-3">
+            <ul class="list-unstyled">
+                <li class="ffont mb-2"><span class="www"><i class="fa-solid fa-location-dot"></i></span> For Sale in Sargodha (1457)</li>
+                <li class="ffont mb-2"><span class="www"><i class="fa-solid fa-location-dot"></i></span> For Sale in Lahore (237)</li>
+                <li class="ffont mb-2"><span class="www"><i class="fa-solid fa-location-dot"></i></span> For Sale in Multan (144)</li>
+                <li class="ffont mb-2"><span class="www"><i class="fa-solid fa-location-dot"></i></span> For Sale in Islamabad (137)</li>
+                <li class="ffont mb-2"><span class="www"><i class="fa-solid fa-location-dot"></i></span> For Sale in Rawalpindi (135)</li>
+                <li class="ffont mb-2"><span class="www"><i class="fa-solid fa-location-dot"></i></span> For Sale in Faisalabad (44)</li>
+            </ul>
+        </div>
+        <div class="col-6 col-md-3 mb-3">
+            <ul class="list-unstyled">
+                <li class="ffont mb-2"><span class="www"><i class="fa-solid fa-location-dot"></i></span> For Sale in Sargodha (159)</li>
+                <li class="ffont mb-2"><span class="www"><i class="fa-solid fa-location-dot"></i></span> For Sale in Lahore (13)</li>
+                <li class="ffont mb-2"><span class="www"><i class="fa-solid fa-location-dot"></i></span> For Sale in Islamabad (13)</li>
+                <li class="ffont mb-2"><span class="www"><i class="fa-solid fa-location-dot"></i></span> For Sale in Karachi (6)</li>
+                <li class="ffont mb-2"><span class="www"><i class="fa-solid fa-location-dot"></i></span> For Sale in Rawalpindi (5)</li>
+                <li class="ffont mb-2"><span class="www"><i class="fa-solid fa-location-dot"></i></span> For Sale in Khushab (3)</li>
+            </ul>
+        </div>
+        <div class="col-6 col-md-3 mb-3">
+            <ul class="list-unstyled">
+                <li class="ffont mb-2"><span class="www"><i class="fa-solid fa-location-dot"></i></span> For Sale in Sargodha (159)</li>
+                <li class="ffont mb-2"><span class="www"><i class="fa-solid fa-location-dot"></i></span> For Sale in Lahore (13)</li>
+                <li class="ffont mb-2"><span class="www"><i class="fa-solid fa-location-dot"></i></span> For Sale in Islamabad (13)</li>
+                <li class="ffont mb-2"><span class="www"><i class="fa-solid fa-location-dot"></i></span> For Sale in Karachi (6)</li>
+                <li class="ffont mb-2"><span class="www"><i class="fa-solid fa-location-dot"></i></span> For Sale in Rawalpindi (5)</li>
+                <li class="ffont mb-2"><span class="www"><i class="fa-solid fa-location-dot"></i></span> For Sale in Khushab (3)</li>
+            </ul>
+        </div>
+    </div>
+    
+    <div class="row mt-4">
+        <div class="col-12 col-md-6 mb-3">
+            <h5 class="text-primary text-center">Residential Properties in <span class="text-anger">Pakistan</span></h5>
+        </div>
+        <div class="col-12 col-md-6 mb-3">
+            <h5 class="text-primary text-center">Shops for Sale in <span class="text-anger">Pakistan</span></h5>
+        </div>
+        
+        <div class="col-6 col-md-3 mb-3">
+            <ul class="list-unstyled">
+                <li class="ffont mb-2"><span class="www"><i class="fa-solid fa-location-dot"></i></span> Houses for Sale in Sargodha (1151)</li>
+                <li class="ffont mb-2"><span class="www"><i class="fa-solid fa-location-dot"></i></span> Houses for Sale in Lahore (231)</li>
+                <li class="ffont mb-2"><span class="www"><i class="fa-solid fa-location-dot"></i></span> Houses for Sale in Multan (144)</li>
+                <li class="ffont mb-2"><span class="www"><i class="fa-solid fa-location-dot"></i></span> Houses for Sale in Rawalpindi (131)</li>
+                <li class="ffont mb-2"><span class="www"><i class="fa-solid fa-location-dot"></i></span> Houses for Sale in Islamabad (129)</li>
+                <li class="ffont mb-2"><span class="www"><i class="fa-solid fa-location-dot"></i></span> Houses for Sale in Faisalabad (44)</li>
+            </ul>
+        </div>
+        <div class="col-6 col-md-3 mb-3">
+            <ul class="list-unstyled">
+                <li class="ffont mb-2"><span class="www"><i class="fa-solid fa-location-dot"></i></span> For Sale in Sargodha (1457)</li>
+                <li class="ffont mb-2"><span class="www"><i class="fa-solid fa-location-dot"></i></span> For Sale in Lahore (237)</li>
+                <li class="ffont mb-2"><span class="www"><i class="fa-solid fa-location-dot"></i></span> For Sale in Multan (144)</li>
+                <li class="ffont mb-2"><span class="www"><i class="fa-solid fa-location-dot"></i></span> For Sale in Islamabad (137)</li>
+                <li class="ffont mb-2"><span class="www"><i class="fa-solid fa-location-dot"></i></span> For Sale in Rawalpindi (135)</li>
+                <li class="ffont mb-2"><span class="www"><i class="fa-solid fa-location-dot"></i></span> For Sale in Faisalabad (44)</li>
+            </ul>
+        </div>
+        <div class="col-6 col-md-3 mb-3">
+            <ul class="list-unstyled">
+                <li class="ffont mb-2"><span class="www"><i class="fa-solid fa-location-dot"></i></span> For Sale in Sargodha (159)</li>
+                <li class="ffont mb-2"><span class="www"><i class="fa-solid fa-location-dot"></i></span> For Sale in Lahore (13)</li>
+                <li class="ffont mb-2"><span class="www"><i class="fa-solid fa-location-dot"></i></span> For Sale in Islamabad (13)</li>
+                <li class="ffont mb-2"><span class="www"><i class="fa-solid fa-location-dot"></i></span> For Sale in Karachi (6)</li>
+                <li class="ffont mb-2"><span class="www"><i class="fa-solid fa-location-dot"></i></span> For Sale in Rawalpindi (5)</li>
+                <li class="ffont mb-2"><span class="www"><i class="fa-solid fa-location-dot"></i></span> For Sale in Khushab (3)</li>
+            </ul>
+        </div>
+        <div class="col-6 col-md-3 mb-3">
+            <ul class="list-unstyled">
+                <li class="ffont mb-2"><span class="www"><i class="fa-solid fa-location-dot"></i></span> For Sale in Sargodha (159)</li>
+                <li class="ffont mb-2"><span class="www"><i class="fa-solid fa-location-dot"></i></span> For Sale in Lahore (13)</li>
+                <li class="ffont mb-2"><span class="www"><i class="fa-solid fa-location-dot"></i></span> For Sale in Islamabad (13)</li>
+                <li class="ffont mb-2"><span class="www"><i class="fa-solid fa-location-dot"></i></span> For Sale in Karachi (6)</li>
+                <li class="ffont mb-2"><span class="www"><i class="fa-solid fa-location-dot"></i></span> For Sale in Rawalpindi (5)</li>
+                <li class="ffont mb-2"><span class="www"><i class="fa-solid fa-location-dot"></i></span> For Sale in Khushab (3)</li>
+            </ul>
+        </div>
+    </div>
+    
+    <div class="row mt-4">
+        <div class="col-12 col-md-6 mb-3">
+            <h5 class="text-primary text-center">Plots for Sale in <span class="text-anger">Pakistan</span></h5>
+        </div>
+        <div class="col-12 col-md-6 mb-3">
+            <h5 class="text-primary text-center">Plots for Sale in <span class="text-anger">Popular Cities</span></h5>
+        </div>
+        
+        <div class="col-6 col-md-3 mb-3">
+            <ul class="list-unstyled">
+                <li class="ffont mb-2"><span class="www"><i class="fa-solid fa-location-dot"></i></span> Houses for Sale in Sargodha (1151)</li>
+                <li class="ffont mb-2"><span class="www"><i class="fa-solid fa-location-dot"></i></span> Houses for Sale in Lahore (231)</li>
+                <li class="ffont mb-2"><span class="www"><i class="fa-solid fa-location-dot"></i></span> Houses for Sale in Multan (144)</li>
+                <li class="ffont mb-2"><span class="www"><i class="fa-solid fa-location-dot"></i></span> Houses for Sale in Rawalpindi (131)</li>
+                <li class="ffont mb-2"><span class="www"><i class="fa-solid fa-location-dot"></i></span> Houses for Sale in Islamabad (129)</li>
+                <li class="ffont mb-2"><span class="www"><i class="fa-solid fa-location-dot"></i></span> Houses for Sale in Faisalabad (44)</li>
+            </ul>
+        </div>
+        <div class="col-6 col-md-3 mb-3">
+            <ul class="list-unstyled">
+                <li class="ffont mb-2"><span class="www"><i class="fa-solid fa-location-dot"></i></span> For Sale in Sargodha (1457)</li>
+                <li class="ffont mb-2"><span class="www"><i class="fa-solid fa-location-dot"></i></span> For Sale in Lahore (237)</li>
+                <li class="ffont mb-2"><span class="www"><i class="fa-solid fa-location-dot"></i></span> For Sale in Multan (144)</li>
+                <li class="ffont mb-2"><span class="www"><i class="fa-solid fa-location-dot"></i></span> For Sale in Islamabad (137)</li>
+                <li class="ffont mb-2"><span class="www"><i class="fa-solid fa-location-dot"></i></span> For Sale in Rawalpindi (135)</li>
+                <li class="ffont mb-2"><span class="www"><i class="fa-solid fa-location-dot"></i></span> For Sale in Faisalabad (44)</li>
+            </ul>
+        </div>
+        <div class="col-6 col-md-3 mb-3">
+            <ul class="list-unstyled">
+                <li class="ffont mb-2"><span class="www"><i class="fa-solid fa-location-dot"></i></span> For Sale in Sargodha (159)</li>
+                <li class="ffont mb-2"><span class="www"><i class="fa-solid fa-location-dot"></i></span> For Sale in Lahore (13)</li>
+                <li class="ffont mb-2"><span class="www"><i class="fa-solid fa-location-dot"></i></span> For Sale in Islamabad (13)</li>
+                <li class="ffont mb-2"><span class="www"><i class="fa-solid fa-location-dot"></i></span> For Sale in Karachi (6)</li>
+                <li class="ffont mb-2"><span class="www"><i class="fa-solid fa-location-dot"></i></span> For Sale in Rawalpindi (5)</li>
+                <li class="ffont mb-2"><span class="www"><i class="fa-solid fa-location-dot"></i></span> For Sale in Khushab (3)</li>
+            </ul>
+        </div>
+        <div class="col-6 col-md-3 mb-3">
+            <ul class="list-unstyled">
+                <li class="ffont mb-2"><span class="www"><i class="fa-solid fa-location-dot"></i></span> For Sale in Sargodha (159)</li>
+                <li class="ffont mb-2"><span class="www"><i class="fa-solid fa-location-dot"></i></span> For Sale in Lahore (13)</li>
+                <li class="ffont mb-2"><span class="www"><i class="fa-solid fa-location-dot"></i></span> For Sale in Islamabad (13)</li>
+                <li class="ffont mb-2"><span class="www"><i class="fa-solid fa-location-dot"></i></span> For Sale in Karachi (6)</li>
+                <li class="ffont mb-2"><span class="www"><i class="fa-solid fa-location-dot"></i></span> For Sale in Rawalpindi (5)</li>
+                <li class="ffont mb-2"><span class="www"><i class="fa-solid fa-location-dot"></i></span> For Sale in Khushab (3)</li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+    <style>
+        .contact-section {
+            background-color: #f8f9fa;
+            padding: 15px 0;
+        }
+
+        .contact-title {
+            font-weight: bold;
+            margin-bottom: 15px;
+            font-size: 18px;
+        }
+
+        .contact-info {
+            margin-bottom: 5px;
+        }
+
+        .contact-address {
+            line-height: 1.5;
+        }
+    </style>
+
+
+    <body>
+        <style>
+            .contact-section {
+
+
+                position: relative;
+
+                bottom: -110px;
+                background-color: #033969;
+                border-radius: 30px;
+                border-bottom: 3px solid #dc133d;
+            }
+
+            .contact-title {
+                font-weight: bold;
+                margin-bottom: 10px;
+                color: #333;
+            }
+
+            .contact-address,
+            .contact-info {
+                color: #666;
+                line-height: 1.6;
+            }
+
+            .font-size {
+                font-size: 13px;
+            }
+
+            .icn {
+                padding-top: 4px;
+                height: 50px;
+                /* width: 50px; */
+                width: 52px;
+                border-radius: 50%;
+                background-color: #dc133d;
+            }
+
+            .icn-two {
+                padding-top: 2px;
+                height: 50px;
+                /* width: 50px; */
+                width: 52px;
+                border-radius: 50%;
+                background-color: #dc133d;
+            }
+
+            .icn-one {
+                padding-top: 2px;
+                height: 50px;
+
+                width: 52px;
+                border-radius: 50%;
+                background-color: #eb0f3e;
+            }
+
+            .font-fm {
+                font-family: 'Trebuchet MS', sans-serif;
+                font-weight: 700;
+                color: white;
+            }
+        </style>
+
+
+        <div class="container contact-section  ">
+            <div class="row">
+                <div
+                    class="col-md-4 mb-4 mb-md-0  border border-end-1 border-top-0 border-bottom-0 border-start-0 text-center">
+                    <div class="icn-one text-light  mx-auto   mb-2"><span class="fs-2 "><i
+                                class="fa-regular fa-map"></i></span></div>
+                    <div class="contact-title mb-0 font-fm">Head Office</div>
+                    <div class="contact-address  font-size text-light">
+                        <p> 2km Mall Road,
+                            Sargodha</p>
+
+                    </div>
+                </div>
+
+                <div
+                    class="col-md-4 mb-4 mb-md-0  border border-end-1 border-top-0 border-bottom-0 border-start-0 ps-5 text-center">
+                    <div class="icn-two text-light  mx-auto  mb-2"><span class="fs-2"><i
+                                class="fa-solid fa-location-dot"></i></span></div>
+                    <div class="contact-title mb-0 font-fm">Lahore Office</div>
+                    <div class="contact-address font-size text-light">
+                        <p> 75B Fazaia Housing scheme
+                            Raiwind Road, Lahore</p>
+
+                    </div>
+                </div>
+
+                <div class="col-md-4 ps-5 text-center">
+                    <div class="icn text-light  mx-auto"><span class="fs-3"><i class="fa-solid fa-phone"></i></span>
+                    </div>
+                    <div class="contact-title mb-0 font-fm">Contact Numbers</div>
+                    <div class="contact-info text-light "><span class="font-fm mb-0">UAN</span> <span
+                            class="font-size">(+92) 48-111-222-084</span></div>
+                    <div class="contact-info text-light"><span class="font-fm ">Mobile </span><span
+                            class="font-size">(+92) 304-111-2627</span></div>
+                </div>
+            </div>
+        </div>
+
+
+
+
+        <style>
+            .footer {
+                background-color: #f8f9fa;
+                padding: 40px 0;
+                margin-top: 50px;
+            }
+
+            .footer-title {
+                font-weight: bold;
+                margin-bottom: 20px;
+            }
+
+            .footer-brand {
+                font-size: 24px;
+                font-weight: bold;
+                margin-bottom: 10px;
+            }
+
+            .footer-byline {
+                font-size: 14px;
+                color: #6c757d;
+                margin-bottom: 20px;
+            }
+
+            .footer-list {
+                list-style: none;
+                padding-left: 0;
+            }
+
+            .footer-list li {
+                margin-bottom: 10px;
+            }
+
+            .address {
+                font-style: normal;
+                margin-bottom: 15px;
+            }
+
+            .section-divider {
+                margin: 30px 0;
+
+                border-top: 1px solid #dee2e6;
+            }
+
+            .bbg {
+                background-color: #033969;
+                color: white;
+            }
+
+            .wit {
+                width: 98%;
+            }
+
+            .m-uto {
+                margin: 60px;
+            }
+        </style>
+
+
+        <footer class="footer bbg">
+            <div class="container">
+                <div class="row m-uto">
+                    <div class="col-md-4 mb-4 mb-md-0">
+                        <div class="footer-brand wit "><img src="./download (1).png" alt="" class="wit"></div>
+
+                    </div>
+
+                    <div class="col-md-2 mb-4 mb-md-0 ">
+                        <div class="footer-title">CONNECT</div>
+                        <ul class="footer-list">
+                            <li>Our Realtors</li>
+                            <li>Events</li>
+                            <li>Login</li>
+                            <li>Register</li>
+                        </ul>
+                    </div>
+
+                    <div class="col-md-3 mb-4 mb-md-0">
+                        <div class="footer-title">COMPANY</div>
+                        <ul class="footer-list">
+                            <li>About Us</li>
+                            <li>Our Stamp Vendors</li>
+                            <li>Terms Of Use</li>
+                            <li>Privacy Policy</li>
+                            <li>Careers</li>
+                            <li>Contact Us</li>
+                        </ul>
+                    </div>
+
+                    <div class="col-md-3">
+                        <div class="footer-title">ADDRESS</div>
+                        <div class="address">
+                            <strong>Branch Office</strong><br>
+                            731-A Gulberg City, Sargodha
+                        </div>
+                        <div class="address">
+                            <strong>Lahore Office</strong><br>
+                            758 Fazaia Housing scheme<br>
+                            Raiwind Road, Lahore
+                        </div>
+                    </div>
+                </div>
+
+
+            </div>
+            <div class="container-fluid ">
+                <div class="section-divider "></div>
+
+                <div class="row">
+                    <div class="col-12 text-center">
+                        <p class="mb-0">© 2023 Jagger.com. All rights reserved.</p>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+
+    </body>
+
+</html>
